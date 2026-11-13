@@ -4,8 +4,10 @@
   "private": true,
   "description": "Mama Malia Centre of Excellence website",
   "scripts": {
+    "pages": "node scripts/build-pages.js",
+    "css": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
     "dev": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --watch",
-    "build": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
+    "build": "node scripts/build-pages.js && tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
     "icons": "node scripts/copy-icons.js"
   },
   "devDependencies": {

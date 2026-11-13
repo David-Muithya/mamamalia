@@ -5,6 +5,9 @@
 @layer base {
   html { scroll-behavior: smooth; }
   body { font-family: 'Inter', system-ui, sans-serif; }
+  /* Single-column grids must not grow to fit wide images (prevents horizontal scroll on phones).
+     Tailwind's grid-cols-* / lg:grid-cols-* utilities still override this. */
+  .grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @layer components {

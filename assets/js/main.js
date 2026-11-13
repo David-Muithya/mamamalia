@@ -160,12 +160,33 @@ if (form) {
       form.reset();
       status.textContent = 'Thank you! We will contact you shortly.';
       status.classList.add('text-green-600');
+      window.location.assign('thank-you.html');
     } catch {
       status.textContent = 'Sorry, we could not send your enquiry. Please call us on +254 721 512 326.';
       status.classList.add('text-red-600');
     } finally {
       btn.disabled = false;
     }
+  });
+}
+
+/* ---------- Gallery filter (gallery.html) ---------- */
+const filterBtns = $$('[data-filter]');
+if (filterBtns.length) {
+  const items = $$('[data-cat]');
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.filter;
+      filterBtns.forEach((b) => {
+        const on = b === btn;
+        b.setAttribute('aria-pressed', String(on));
+        b.classList.toggle('bg-brand-navy', on);
+        b.classList.toggle('text-white', on);
+        b.classList.toggle('bg-white', !on);
+        b.classList.toggle('text-brand-navy', !on);
+      });
+      items.forEach((it) => it.classList.toggle('hidden', cat !== 'all' && it.dataset.cat !== cat));
+    });
   });
 }
 

@@ -1,0 +1,64 @@
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-brand-yellow text-brand-navy font-semibold px-4 py-2 rounded-full">Skip to main content</a>
+
+  <!-- TOP BAR -->
+  <div class="hidden lg:block bg-brand-navy text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <a href="tel:+254721512326" class="hover:text-brand-yellow"><i class="bi bi-telephone-fill mr-1"></i> +254 721 512 326</a>
+        <a href="tel:+254724583996" class="hover:text-brand-yellow"><i class="bi bi-telephone-fill mr-1"></i> +254 724 583 996</a>
+        <a href="tel:+254707832257" class="hover:text-brand-yellow"><i class="bi bi-telephone-fill mr-1"></i> +254 707 832 257</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <span><i class="bi bi-geo-alt-fill mr-1 text-brand-yellow"></i> Tseikuru, Kenya</span>
+        <span class="bg-brand-yellow text-brand-navy font-semibold text-xs px-3 py-1 rounded-full">Admissions Open</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white transition-shadow">
+    <nav class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Mama Malia Schools home">
+        <!-- Placeholder logo: replace with the real school logo -->
+        <svg width="44" height="48" viewBox="0 0 44 48" aria-hidden="true">
+          <path d="M22 2 4 9v14c0 11 8 19 18 23 10-4 18-12 18-23V9L22 2Z" fill="#0B2A6B"/>
+          <path d="M22 2 4 9v14c0 11 8 19 18 23" fill="none" stroke="#FFC107" stroke-width="2"/>
+          <text x="22" y="29" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="700" font-size="15" fill="#fff">MM</text>
+        </svg>
+        <span class="leading-tight">
+          <span class="block font-heading font-bold text-brand-navy text-lg">Mama Malia</span>
+          <span class="block text-[11px] font-semibold tracking-wide text-brand-blue">Learn • Excel • Lead</span>
+        </span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-7 font-medium text-sm text-brand-navy">
+        <li><a href="index.html" class="{{d:home}}" {{c:home}}>Home</a></li>
+        <li><a href="about.html" class="{{d:about}}" {{c:about}}>About</a></li>
+        <li><a href="academics.html" class="{{d:academics}}" {{c:academics}}>Academics</a></li>
+        <li><a href="admissions.html" class="{{d:admissions}}" {{c:admissions}}>Admissions</a></li>
+        <li><a href="campus-life.html" class="{{d:campus-life}}" {{c:campus-life}}>Campus Life</a></li>
+        <li><a href="gallery.html" class="{{d:gallery}}" {{c:gallery}}>Gallery</a></li>
+        <li><a href="contact.html" class="{{d:contact}}" {{c:contact}}>Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <a href="admissions.html#apply" class="hidden sm:inline-flex bg-brand-yellow text-brand-navy font-semibold rounded-full px-6 py-2.5 hover:bg-brand-yellow-dark transition focus-visible:ring-2 focus-visible:ring-brand-navy">Apply Now</a>
+        <button id="menuBtn" class="lg:hidden text-brand-navy text-3xl" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-brand-border bg-white">
+      <ul class="px-4 py-4 space-y-1 font-medium text-brand-navy">
+        <li><a href="index.html" class="block py-2 {{m:home}}" {{c:home}}>Home</a></li>
+        <li><a href="about.html" class="block py-2 {{m:about}}" {{c:about}}>About</a></li>
+        <li><a href="academics.html" class="block py-2 {{m:academics}}" {{c:academics}}>Academics</a></li>
+        <li><a href="admissions.html" class="block py-2 {{m:admissions}}" {{c:admissions}}>Admissions</a></li>
+        <li><a href="campus-life.html" class="block py-2 {{m:campus-life}}" {{c:campus-life}}>Campus Life</a></li>
+        <li><a href="gallery.html" class="block py-2 {{m:gallery}}" {{c:gallery}}>Gallery</a></li>
+        <li><a href="contact.html" class="block py-2 {{m:contact}}" {{c:contact}}>Contact</a></li>
+        <li><a href="admissions.html#apply" class="block text-center bg-brand-yellow text-brand-navy font-semibold rounded-full px-6 py-3 mt-2">Apply Now</a></li>
+      </ul>
+    </div>
+  </header>
