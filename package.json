@@ -1,0 +1,17 @@
+{
+  "name": "mama-malia-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mama Malia Centre of Excellence website",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --watch",
+    "build": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
+    "icons": "node scripts/copy-icons.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.11.3"
+  }
+}
