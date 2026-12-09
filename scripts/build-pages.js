@@ -44,7 +44,7 @@ function hero(meta) {
       <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-white/5"></div>
       <div class="max-w-7xl mx-auto px-4 py-14 md:py-20 relative">
         <nav aria-label="Breadcrumb" class="text-sm text-white/80">
-          <a href="index.html" class="hover:text-brand-yellow">Home</a>
+          <a href="index.html" class="inline-block py-2.5 hover:text-brand-yellow">Home</a>
           <i class="bi bi-chevron-right text-xs mx-1"></i>
           <span class="text-white">${esc(meta.crumb)}</span>
         </nav>

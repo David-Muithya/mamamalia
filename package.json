@@ -4,16 +4,20 @@
   "private": true,
   "description": "Mama Malia Centre of Excellence website",
   "scripts": {
+    "dev": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --watch",
+    "icons": "node scripts/copy-icons.js",
     "pages": "node scripts/build-pages.js",
     "css": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
-    "dev": "tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --watch",
-    "build": "node scripts/build-pages.js && tailwindcss -i ./assets/css/tailwind.input.css -o ./assets/css/style.css --minify",
-    "icons": "node scripts/copy-icons.js"
+    "build": "npm run icons && npm run pages && npm run css && node scripts/copy-dist.js",
+    "preview": "npx serve dist"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.17"
   },
   "dependencies": {
     "bootstrap-icons": "^1.11.3"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
