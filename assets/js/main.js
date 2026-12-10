@@ -155,7 +155,8 @@ if (form) {
     const btn = $('button[type="submit"]', form);
     btn.disabled = true;
     try {
-      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      // URL-encoded (not multipart): Vercel functions parse it automatically
+      const res = await fetch(form.action, { method: 'POST', body: new URLSearchParams(data), headers: { Accept: 'application/json' } });
       if (!res.ok) throw new Error('Request failed');
       form.reset();
       status.textContent = 'Thank you! We will contact you shortly.';
